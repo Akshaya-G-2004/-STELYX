@@ -167,6 +167,13 @@
   background: rgb(255 254 250 / 94%);
 }
 
+.messageLink {
+  color: #664b74;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .userMessage {
   align-self: flex-end;
   border-bottom-right-radius: 4px;

@@ -53,7 +53,10 @@ export async function POST(request: Request) {
   const apiKey = process.env.GROQ_API_KEY;
   if (!apiKey) {
     return NextResponse.json(
-      { error: "The AI assistant is not configured yet. Please email hello@stelyx.com." },
+      {
+        error:
+          "The AI assistant is not configured yet. Please email stellyxtechnologies@gmail.com.",
+      },
       { status: 503 },
     );
   }

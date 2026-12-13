@@ -10,6 +10,30 @@ type ChatMessage = {
   content: string;
 };
 
+function renderMessageContent(content: string) {
+  const contactPattern = /(stellyxtechnologies@gmail\.com|enquiry form)/gi;
+
+  return content.split(contactPattern).map((part, index) => {
+    if (/^stellyxtechnologies@gmail\.com$/i.test(part)) {
+      return (
+        <a className={styles.messageLink} href="mailto:stellyxtechnologies@gmail.com" key={index}>
+          {part}
+        </a>
+      );
+    }
+
+    if (/^enquiry form$/i.test(part)) {
+      return (
+        <a className={styles.messageLink} href="/about#project-enquiry" key={index}>
+          {part}
+        </a>
+      );
+    }
+
+    return part;
+  });
+}
+
 const welcomeMessage: ChatMessage = {
   role: "assistant",
   content: "Hi! I’m STELLYX’s AI assistant. What are you looking to create or improve?",
@@ -430,7 +454,9 @@ export default function AIChatbot() {
                 className={message.role === "user" ? styles.userMessage : styles.assistantMessage}
                 key={`${index}-${message.role}`}
               >
-                {message.content}
+                {message.role === "assistant"
+                  ? renderMessageContent(message.content)
+                  : message.content}
               </div>
             ))}
 
