@@ -183,7 +183,7 @@ export default function ScrapbookJournal() {
         <div style={{ height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
           <div>
             <div className="washi-tape kraft" style={{ top: '20px', left: '24px', width: '80px', transform: 'rotate(-2deg)' }}>04</div>
-            <h2 className="handwritten-header" style={{ marginTop: '20px' }}>SEO GEO's <span>optimization</span></h2>
+            <h2 className="handwritten-header" style={{ marginTop: '20px' }}>SEO GEO&apos;s <span>optimization</span></h2>
             <p className="handwritten-body">
               We help brands get discovered across search engines and AI-powered platforms through smarter visibility strategies.
             </p>
@@ -245,7 +245,7 @@ export default function ScrapbookJournal() {
           <div className="contact-note-card">
             <div className="note-tape"></div>
             <p className="contact-note-body">
-              Tell us what you're trying to build. We'll tell you how we'd approach it, what it involves and what it would realistically cost.
+              Tell us what you&apos;re trying to build. We&apos;ll tell you how we&apos;d approach it, what it involves and what it would realistically cost.
             </p>
           </div>
           <div className="contact-cta-box">
