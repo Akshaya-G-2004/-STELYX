@@ -21,6 +21,10 @@ function isChatMessage(value: unknown): value is ChatMessage {
   );
 }
 
+function removeAsterisks(content: string) {
+  return content.replace(/\*/g, "");
+}
+
 export async function POST(request: Request) {
   let payload: unknown;
 
@@ -131,5 +135,5 @@ export async function POST(request: Request) {
     );
   }
 
-  return NextResponse.json({ message: assistantMessage.content });
+  return NextResponse.json({ message: removeAsterisks(assistantMessage.content) });
 }
