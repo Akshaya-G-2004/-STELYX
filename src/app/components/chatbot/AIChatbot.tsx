@@ -180,9 +180,11 @@ export default function AIChatbot() {
         throw new Error("The assistant returned an unexpected response.");
       }
 
+      const assistantMessage = result.message;
+
       setMessages((currentMessages) => [
         ...currentMessages,
-        { role: "assistant", content: result.message },
+        { role: "assistant", content: assistantMessage },
       ]);
     } catch (requestError) {
       setError(
