@@ -240,71 +240,84 @@
 
 @media (max-width: 600px) {
   .footer {
-    --hex-width: 72px;
-    --hex-height: 83.14px;
-    --hex-gap: 4px;
-    --hex-row-step: 65.82px;
-    --hex-row-offset: calc((var(--hex-width) + var(--hex-gap)) / 2);
+    min-height: auto;
+    padding: 28px 22px 18px;
+  }
 
-    min-height: 230px;
-    padding: 18px 22px 14px;
+  .hexGrid {
+    display: none;
   }
 
   .footerBottom {
-    min-height: 62px;
+    min-height: 0;
     align-items: flex-start;
     flex-direction: column;
-    justify-content: flex-end;
-    gap: 8px;
+    justify-content: flex-start;
+    gap: 10px;
     font-size: 12px;
-    padding-bottom: 12px;
+    padding: 18px 0 0;
   }
 
   .footerContent {
     min-height: 0;
-    grid-template-columns: 1fr auto;
-    gap: 10px 12px;
-    padding: 8px 0 14px;
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: 22px;
+    padding: 0 0 22px;
   }
 
   .getInTouch {
-    grid-column: 1 / -1;
+    grid-column: auto;
+    width: 100%;
   }
 
   .contactList {
-    gap: 6px;
+    gap: 12px;
+  }
+
+  .contactItem {
+    align-items: flex-start;
+  }
+
+  .contactValue {
+    max-width: 100%;
+    font-size: 13px;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
   }
 
   .socials {
-    justify-self: end;
+    width: 100%;
+    justify-self: start;
   }
 
   .socialLabel {
-    margin-bottom: 8px;
+    margin-bottom: 10px;
   }
 
   .socialButtons {
-    gap: 8px;
+    gap: 10px;
   }
 
   .socialButton {
-    width: 36px;
-    height: 36px;
+    width: 42px;
+    height: 42px;
   }
 
   .socialButton svg {
-    width: 20px;
-    height: 20px;
+    width: 22px;
+    height: 22px;
   }
 
   .contactEmoji {
-    width: 28px;
-    flex-basis: 28px;
-    font-size: 24px;
+    width: 30px;
+    flex-basis: 30px;
+    padding-top: 1px;
+    font-size: 22px;
   }
 
-  .getInTouch h2 {
-    font-size: 24px;
+  .brand {
+    font-size: 16px;
   }
 }
 

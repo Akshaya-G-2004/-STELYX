@@ -1259,6 +1259,11 @@ a {
     width: 100%;
     max-width: 720px;
     margin: 0 auto;
+    transform: translateY(-50px);
+  }
+
+  .services .service-grid {
+    display: none;
   }
 }
 
@@ -5112,8 +5117,192 @@ a {
 }
 
 @media (max-width: 650px) {
-  .hero img:not(.hero-paper-bg__image) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 540px;
+    align-items: start;
+    padding: 38px clamp(18px, 6vw, 24px) 24px;
+  }
+
+  .hero img:not(.hero-paper-bg__image):not(.hero-laptop):not(.hero-laptop-base) {
     display: none !important;
+  }
+
+  .hero-art {
+    display: none;
+  }
+
+  .hero-copy {
+    z-index: 3;
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+    grid-column: 1;
+  }
+
+  .hero h1 {
+    width: 100%;
+    font-size: clamp(30px, 9.6vw, 42px);
+    white-space: nowrap;
+    word-break: normal;
+    overflow-wrap: normal;
+    hyphens: none;
+  }
+
+  .hero-laptop-base {
+    display: block !important;
+    top: 61%;
+    left: 14%;
+    width: 72%;
+    z-index: 1;
+    opacity: 0.9;
+  }
+
+  .hero-laptop {
+    display: block !important;
+    top: 54%;
+    left: 22%;
+    width: 55%;
+    z-index: 2;
+    opacity: 0.9;
+  }
+}
+
+@media (min-width: 651px) and (max-width: 900px) {
+  .hero {
+    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+    align-items: center;
+    gap: clamp(16px, 2.4vw, 24px);
+    min-height: 650px;
+    padding: 28px clamp(20px, 4vw, 40px);
+  }
+
+  .hero-copy {
+    grid-column: 1;
+    grid-row: 1;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    z-index: 20;
+  }
+
+  .hero h1 {
+    font-size: clamp(34px, 5vw, 46px);
+    word-break: normal;
+    overflow-wrap: normal;
+    hyphens: none;
+  }
+
+  .hero-art {
+    grid-column: 2;
+    grid-row: 1;
+    min-height: 520px;
+    height: 100%;
+  }
+
+  .hero-laptop-base {
+    top: 30%;
+    left: 35%;
+    width: 62%;
+    z-index: 1;
+    opacity: 0.95;
+  }
+
+  .hero-laptop {
+    top: 15%;
+    left: 43%;
+    width: 48%;
+    z-index: 2;
+  }
+
+  .hero-ai {
+    top: 4%;
+    left: 31%;
+    width: 10%;
+  }
+
+  .hero-db {
+    top: 9%;
+    left: 47%;
+    width: 9%;
+  }
+
+  .hero-development {
+    top: 13%;
+    left: 82%;
+    width: 11%;
+  }
+
+  .hero-cloud {
+    top: 48%;
+    left: 81%;
+    width: 14%;
+  }
+
+  .hero-growth {
+    top: 69%;
+    left: 76%;
+    width: 15%;
+  }
+
+  .idea-note {
+    top: 72%;
+    left: 0;
+    width: clamp(110px, 17vw, 155px);
+    height: 110px;
+    padding: 15px;
+  }
+
+  .hero-art-label {
+    top: 7%;
+    right: 2%;
+    font-size: 9px;
+  }
+}
+
+/* Mobile overflow guard: keep content inside the viewport before the
+   larger, section-specific mobile redesign. */
+@media (max-width: 768px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .page,
+  .inner-page,
+  section,
+  article,
+  form,
+  aside {
+    max-width: 100%;
+  }
+
+  h1,
+  h2,
+  h3,
+  p,
+  li,
+  a,
+  label,
+  small,
+  strong,
+  span {
+    overflow-wrap: break-word;
+  }
+
+  img,
+  svg,
+  video,
+  canvas {
+    max-width: 100%;
+  }
+
+  input,
+  select,
+  textarea,
+  button {
+    max-width: 100%;
   }
 }
 
