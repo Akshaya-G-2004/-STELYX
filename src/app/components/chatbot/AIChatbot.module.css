@@ -417,6 +417,12 @@
   }
 }
 
+@media (max-width: 900px) {
+  .speechBubble {
+    right: 0;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .launcher {
     transition: none;
