@@ -5,9 +5,8 @@ import SiteHeader from "../components/SiteHeader";
 import ProjectEnquiryForm from "./ProjectEnquiryForm";
 
 export const metadata: Metadata = {
-  title: "About — STELYX",
-  description:
-    "Meet the people and ideas behind STELYX, a creative technology studio bringing design and technology together.",
+  title: "STELLYX — Digital Experiences",
+  description: "A creative technology studio building digital products, AI solutions and digital experiences.",
 };
 
 const projects = [

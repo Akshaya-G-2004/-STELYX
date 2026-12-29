@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { FormEvent } from "react";
 import Image from "next/image";
+import Link from "next/link";
 
 export default function ProjectEnquiryForm() {
   const [status, setStatus] = useState("");
@@ -181,7 +182,10 @@ export default function ProjectEnquiryForm() {
       </div>
 
       <div className="about-form-submit">
-        <p>We&apos;ll only use your details to reply to this enquiry.</p>
+        <p>
+          We&apos;ll only use your details to reply to this enquiry.{" "}
+          <Link href="/privacy-policy">Privacy Policy</Link>
+        </p>
         <button type="submit" className="about-form-button">
           Send Project Enquiry <span aria-hidden="true">↗</span>
         </button>

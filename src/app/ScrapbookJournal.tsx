@@ -1,5 +1,6 @@
 'use client';
 import React, { useState, useEffect, type ReactNode, type TouchEvent } from 'react';
+import Link from 'next/link';
 import './ScrapbookJournal.css';
 
 type JournalSpread = {
@@ -248,10 +249,10 @@ export default function ScrapbookJournal() {
               Tell us what you&apos;re trying to build. We&apos;ll tell you how we&apos;d approach it, what it involves and what it would realistically cost.
             </p>
           </div>
-          <div className="contact-cta-box">
+          <Link className="contact-cta-box" href="/about#project-enquiry">
             <span>Discuss your project</span>
             <span className="arrow">&rarr;</span>
-          </div>
+          </Link>
         </div>
       )
     }
@@ -501,9 +502,6 @@ export default function ScrapbookJournal() {
           </button>
         </div>
 
-        <div className="mobile-swipe-hint">
-          &larr; Swipe to flip &rarr;
-        </div>
       </div>
 
     </div>
