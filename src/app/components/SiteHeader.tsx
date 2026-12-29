@@ -35,7 +35,45 @@ export default function SiteHeader({ active }: SiteHeaderProps) {
             Insights
           </Link>
         )}
+        {menuOpen && (
+          <a
+            className="nav-cta nav-mobile-cta"
+            href="/about#project-enquiry"
+            onClick={() => setMenuOpen(false)}
+            aria-label="Let's Talk"
+          >
+            <Image
+              src="/collage/nav_bar/lets_talk.png"
+              alt=""
+              width={724}
+              height={344}
+              className="nav-cta__image"
+            />
+            <span className="nav-cta__text">
+              Let&apos;s Talk <span aria-hidden="true">↗</span>
+            </span>
+          </a>
+        )}
       </div>
+
+      {!menuOpen && (
+        <a
+          className="nav-cta nav-cta--responsive"
+          href="/about#project-enquiry"
+          aria-label="Let's Talk"
+        >
+          <Image
+            src="/collage/nav_bar/lets_talk.png"
+            alt=""
+            width={724}
+            height={344}
+            className="nav-cta__image"
+          />
+          <span className="nav-cta__text">
+            Let&apos;s Talk <span aria-hidden="true">↗</span>
+          </span>
+        </a>
+      )}
 
       <button
         className={`nav-toggle${menuOpen ? " is-open" : ""}`}
@@ -50,23 +88,6 @@ export default function SiteHeader({ active }: SiteHeaderProps) {
         <span className="nav-toggle__line" aria-hidden="true" />
       </button>
 
-      <a
-        className="nav-cta"
-        href="/about#project-enquiry"
-        aria-label="Let's Talk"
-      >
-        <Image
-          src="/collage/nav_bar/lets_talk.png"
-          alt=""
-          width={724}
-          height={344}
-          priority
-          className="nav-cta__image"
-        />
-        <span className="nav-cta__text">
-          Let&apos;s Talk <span aria-hidden="true">↗</span>
-        </span>
-      </a>
     </nav>
   );
 }

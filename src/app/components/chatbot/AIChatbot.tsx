@@ -625,13 +625,10 @@ export default function AIChatbot() {
 
       <div className={styles.launcherWrap}>
         {!isOpen && (
-          <Image
-            src="/collage/chat/need-help-bubble.png"
-            alt=""
-            width={2624}
-            height={1618}
-            className={styles.speechBubble}
-          />
+          <div className={styles.speechBubble} aria-hidden="true">
+            <span className={styles.speechBubbleMobile}>Need help?</span>
+            <span className={styles.speechBubbleDesktop}>Need some help?</span>
+          </div>
         )}
         <button
           className={styles.launcher}

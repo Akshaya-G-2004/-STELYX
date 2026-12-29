@@ -5151,18 +5151,18 @@ a {
 
   .hero-laptop-base {
     display: block !important;
-    top: 61%;
-    left: 14%;
-    width: 72%;
+    top: 20%;
+    left: 24%;
+    width: 78%;
     z-index: 1;
     opacity: 0.9;
   }
 
   .hero-laptop {
     display: block !important;
-    top: 54%;
-    left: 22%;
-    width: 55%;
+    top: 16%;
+    left: 42%;
+    width: 50%;
     z-index: 2;
     opacity: 0.9;
   }
@@ -5216,8 +5216,8 @@ a {
   }
 
   .hero-ai {
-    top: 4%;
-    left: 31%;
+    top: 32%;
+    left: 38%;
     width: 10%;
   }
 
@@ -5303,6 +5303,29 @@ a {
   textarea,
   button {
     max-width: 100%;
+  }
+}
+
+@media (max-width: 650px) {
+  .journey .section-heading {
+    margin-bottom: 16px;
+  }
+
+  .journey-image {
+    height: 150px;
+    margin-bottom: 8px;
+  }
+
+  .journey-item .step-number {
+    margin: 0 0 4px;
+  }
+
+  .journey-item h3 {
+    margin: 0 0 5px;
+  }
+
+  .journey-item > p:last-child {
+    margin: 0;
   }
 }
 
